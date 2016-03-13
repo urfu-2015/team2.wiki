@@ -1,9 +1,9 @@
 # Поля
-login<br/>
-passHash<br/>
-mail<br/>
-token<br/>
-questsCreated<br/>
-questsDOne<br/>
-questsStarted<br/>
-avatar
+* login
+* passHash
+* mail
+* token
+* questsCreated
+* questsDOne
+* questsStarted
+* avatar
