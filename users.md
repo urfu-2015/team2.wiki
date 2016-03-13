@@ -2,8 +2,8 @@
 * login
 * passHash
 * mail
-* token
-* questsCreated
-* questsDOne
-* questsStarted
+* token - для авторизации через соцсеть
+* questsCreated - массив questId
+* questsDOne - массив questId
+* questsStarted - массив questId
 * avatar
