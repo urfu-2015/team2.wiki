@@ -6,4 +6,4 @@
 * `questsCreated` - массив questId
 * `questsDone` - массив questId
 * `questsStarted` - массив questId
-* avatar
+* `avatar`
