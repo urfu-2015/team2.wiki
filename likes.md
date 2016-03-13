@@ -2,5 +2,5 @@
 
 * `value` - `true` = лайк, `false` = дизлайк
 * `userId`
-* `collection`
+* `collection` - какого типа объект
 * `objectId` - чему поставлен лайк
