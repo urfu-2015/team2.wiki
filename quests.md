@@ -4,4 +4,3 @@
 * `city`
 * `authorId`
 * `description`
-* `stages` - массив `stageId`
