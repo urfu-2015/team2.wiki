@@ -4,3 +4,7 @@
 * `city`
 * `authorId`
 * `description`
+* `likesCount
+* `dislikesCount`
+* `comments`
+* `stages`
