@@ -1,0 +1,3 @@
+* `questId`
+* `text`
+* `userId`
